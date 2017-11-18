@@ -1,4 +1,5 @@
-# This is a repository of code for sql queries in excel.
+# excelSQL
+Repository of code for sql queries in excel
 
 ## tools
 * PD-3PO: 
